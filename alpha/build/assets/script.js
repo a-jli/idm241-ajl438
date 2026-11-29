@@ -1,3 +1,5 @@
+console.log('aaa');
+
 let starClicked = false;
 const ratingStars = document.querySelectorAll('.star');
 let starId = '';
@@ -202,3 +204,17 @@ function leftRightUnHover(starId) {
         star5.style.display = 'block';
     }
 }
+
+
+
+
+
+const ratingBtn = document.querySelector('.rating-submit-button');
+const ratingTotal = 4.82;
+const ratingsNumbers = document.querySelector('.ratings-numbers');
+console.log(ratingBtn);
+
+ratingBtn.addEventListener('click', function (event) {
+    console.log('clicked');
+    ratingsNumbers.textContent = (ratingTotal + 'aaaverage rating from 153 total ratings');
+});
