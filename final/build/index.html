@@ -89,7 +89,7 @@
                     <p>More like this</p>
                 </button>
             </div>
-            <div class="tick-wrapper">
+            <div class="tick-wrapper special">
                 <svg class="popup_tick" height="18" viewBox="0 0 14 18" xmlns="http://www.w3.org/2000/svg" 
                 width="14"><path class="popup_tick_fill"  d="M2 0L11 9L2 18V0Z"></path>
                 <path class="popup_tick_outline" fill="white" d="M4 18L13 9L4 0H2L11 9.00006L2.00006 18H4Z"></path>
@@ -124,7 +124,7 @@
                         WASD to move left click on spells in inventory to place into magic circle right click on spells to open upgrade menu left click on upgrades to place
                     </p>
                     <br><br><br>
-                <button class="more-like-this">
+                <button class="more-like-this-2">
                     <svg version="1.1" width="18" stroke="currentColor" 
                     stroke-linecap="round" role="img" aria-hidden="" 
                     viewBox="0 0 24 24" fill="none" stroke-width="2" height="18" 
@@ -161,14 +161,14 @@
                     <path fill="#858585" d="M0.005 8l-0.005-4.876 6-0.815v5.691zM7 2.164l7.998-1.164v7h-7.998zM15 9l-0.002 7-7.998-1.125v-5.875zM6 14.747l-5.995-0.822-0-4.926h5.995z"></path>
                     </svg>
                 </div>
-                <div class="hover-modal">
+                <div class="hover-modal hover-modal-3">
                     <h4>Re CURSE</h4>
                     <p class="say-linda">
                         Re CURSE -=Controls=- WASD - Move Space - Dodge Left click - Parry Right Click - Shoot Left Shift - Time Slow You have six shots per
                     </p>
                     <img class="modal-img n1" src="assets/images/modal-img1-4.png">
                     <img class="modal-img n2" src="assets/images/modal-img2-4.png">
-                <button class="more-like-this">
+                <button class="more-like-this-3">
                     <svg version="1.1" width="18" stroke="currentColor" 
                     stroke-linecap="round" role="img" aria-hidden="" 
                     viewBox="0 0 24 24" fill="none" stroke-width="2" height="18" 
@@ -179,7 +179,7 @@
                         <p>More like this</p>
                 </button>
                 </div>
-                <div class="tick-wrapper">
+                <div class="tick-wrapper special2">
                     <svg class="popup_tick" height="18" viewBox="0 0 14 18" xmlns="http://www.w3.org/2000/svg" 
                     width="14"><path class="popup_tick_fill"  d="M2 0L11 9L2 18V0Z"></path>
                     <path class="popup_tick_outline" fill="white" d="M4 18L13 9L4 0H2L11 9.00006L2.00006 18H4Z"></path>
@@ -190,11 +190,11 @@
 <!-- LIGHTBOX AND POPUPS ================================================================= -->
         <div class="lightbox"></div>
 
-        <div class="popup">
+        <div class="popup add-to-collection-popup">
             <div class="popup-width">
                 <div class="horizontal">
-                    <h2>Add "re:curse" to collection</h2>
-                    <p class="exit-button">x</p>
+                    <h2 class="game-title-text">Add "re:curse" to collection</h2>
+                    <p class="exit-button"><svg stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" role="img" height="18" fill="none" width="18" aria-hidden="" version="1.1" class="svgicon icon_cross2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></p>
                 </div>
                 <hr>
                 <p>Add this game to a collection to save it for later.</p>
@@ -204,13 +204,16 @@
                         <input value="new" class="radio" name="add_to" type="radio">
                         <span class="label"><strong>Add to new collection titled</strong></span>
                     </div>
-                    <input name="collection[title]" 
+                    
+                    <input class="indent" name="collection[title]" 
                     placeholder="Your Collection" type="text">
-                    <label class="privacy_toggle"><input name="collection[private]" type="checkbox">
+                    <label class="indent" class="privacy_toggle"><input name="collection[private]" type="checkbox">
                         <span class="sub">Private collection — Only you can see the contents</span>
                     </label>
                 </div>
+                <br>
                 <hr>
+                <br>
                 <div class="label">
                     <strong>Words about the game</strong>
                     <span class="sub"> — Optional</span>
@@ -230,10 +233,11 @@
             <div class="popup-width"> 
                 <div class="horizontal">
                     <h2>Rate & Review re:curse</h2>
-                    <p class="exit-button exit-button-2">x</p>
+                    <p class="exit-button exit-button-2"><svg stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" role="img" height="18" fill="none" width="18" aria-hidden="" version="1.1" class="svgicon icon_cross2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></p>
                 </div>
                 <hr>
                 <p>Choose a rating from 1 to 5 stars</p>
+                <br>
                 
         <div class="stars show">
             <svg class="star" id="s1"
@@ -257,11 +261,15 @@
                 <path d="M16 6.204l-5.528-0.803-2.472-5.009-2.472 5.009-5.528 0.803 4 3.899-0.944 5.505 4.944-2.599 4.944 2.599-0.944-5.505 4-3.899z"></path>
             </svg>
         </div>
-        <button class="rating-submit-button">aaaaaugh</button>
+        <p class="sub"><strong>Your review</strong></p>
+        <p class="sub">Share what you liked or disliked about this project. Our community rules apply here. Reviews are shared with developers and your followers.</p>
+        <img src="assets/images/input-placeholder.png">
+        <button class="rating-submit-button">Submit</button>
+        </div>
         </div>
         
 
-    <br><br><br>
+    <br><br>
     </header>
 
     <div class="container-wrapper">
@@ -302,6 +310,12 @@
                     <li>Click ON</li>
                 </ul>
                 <h4>Star Icon</h4>
+                <ul>
+                    <li>Hover ON</li>
+                    <li>Hover OFF</li>
+                    <li>Click ON</li>
+                </ul>
+                <h4>Submit Button</h4>
                 <ul>
                     <li>Hover ON</li>
                     <li>Hover OFF</li>
@@ -366,10 +380,10 @@
                     <li>Mouse UP</li>
                     <ul>
                         <li>Button slides UP 2px over 0.2s</li>
-                        <li>"Add to collection" modal opens</li>
+                        <li>"Add to collection" modal increases opacity from 0% to 100% over 0.2s</li>
                         <ul>
-                            <li>GREY fill overlays window under modal over 0.12s</li>
-                            <li>Overlay increases opacity from 0% to 60% over 0.12s</li>
+                            <li>GREY fill overlays window under modal over 0.2s</li>
+                            <li>Overlay increases opacity from 0% to 60% over 0.2s</li>
                         </ul>
                     </ul>
                 </ul>
@@ -420,9 +434,9 @@
                     </ul>
                     <li>Click ON</li>
                         <ul>
-                        <li>GREY fill overlays window under modal over 0.12s</li>
-                        <li>Overlay increases opacity from 0% to 60% over 0.12s</li>
-                        <li>Rate & Review Modal overlays GREY fill</li>
+                        <li>GREY fill overlays window under modal over 0.2s</li>
+                        <li>Overlay increases opacity from 0% to 60% over 0.2s</li>
+                        <li>Rate & Review Modal overlays GREY fill, increasing opacity from 0% to 100% over 0.2s</li>
                     </ul>
                 </ul>
                     <h4>Star Icons Default - Any Star Selected</h4>
@@ -486,6 +500,32 @@
                             <li>Star outline stays GREY, ignoring Hover OFF</li>
                         </ul>
                     </ul>
+                <h4>Submit Button</h4>
+                <ul>
+                    <li>Hover ON</li>
+                        <ul>
+                            <li>Cursor changes from Default to Pointer</li>
+                        </ul>                 
+                    <li>Hover OFF</li>
+                        <ul>
+                            <li>Cursor changes from Pointer to Default</li>
+                        </ul>    
+                    <li>Click ON</li>
+                        <ul>
+                            <li>Any Star Selected</li>
+                                <ul>
+                                <li>Overlay decreases opacity from 60% to 0% over 0.2s</li>
+                                <li>Rating Modal decreases opacity from 100% to 0% over 0.2s</li>
+                                <li>Rating database is updated with corresponding rating</li>
+                                <li>Rating Stars Tooltip text is updated with corresponding rating</li>
+                                <li>If no rating has previously been submitted using the Submit Button, number of ratings increases by 1 </li>
+                                </ul>
+                            <li>No Star Selected</li>
+                            <ul>
+                                <li>N/A</li>
+                            </ul> 
+                        </ul> 
+                </ul>
             </div>
         </div>
         

@@ -3,6 +3,8 @@ const moreLikeThisBtn2 = document.querySelector('.add-to-collection-2');
 const moreLikeThisBtn3 = document.querySelector('.add-to-collection-3');
 
 const realMoreLikeThisBtn = document.querySelector('.more-like-this');
+const realMoreLikeThisBtn2 = document.querySelector('.more-like-this-2');
+const realMoreLikeThisBtn3 = document.querySelector('.more-like-this-3');
 
 const popup = document.querySelector('.popup');
 const popupRate = document.querySelector('.popup-ratings');
@@ -17,36 +19,30 @@ const recurse1 = document.querySelector('.devpalmer');
 const recurse2 = document.querySelector('.blankimg');
 const recurse3 = document.querySelector('.shootergame');
 
+const gameTitleText = document.querySelector('.game-title-text')
+
+
 moreLikeThisBtn.addEventListener('mouseup', function (event) {
-    console.log('clicked');
     popup.classList.add('show');
     lightbox.classList.add('show');
-    console.log(popup.classList);
-    console.log(lightbox.classList);
+    gameTitleText.textContent = ('Add "re:curse" to collection');
 });
 moreLikeThisBtn2.addEventListener('mouseup', function (event) {
-    console.log('clicked');
     popup.classList.add('show');
     lightbox.classList.add('show');
-    console.log(popup.classList);
-    console.log(lightbox.classList);
+    gameTitleText.textContent = ('Add "re:Curse" to collection');
 });
 moreLikeThisBtn3.addEventListener('mouseup', function (event) {
-    console.log('clicked');
+    gameTitleText.textContent = ('Add "Re CURSE" to collection');
     popup.classList.add('show');
     lightbox.classList.add('show');
-    console.log(popup.classList);
-    console.log(lightbox.classList);
 });
 
 
 ratings.addEventListener('mouseup', function (event) {
-    console.log('ratingsclicked');
     starClicked = false;
     popupRate.classList.add('show');
     lightbox.classList.add('show');
-    console.log(popup.classList);
-    console.log(lightbox.classList);
             star1.classList.remove('darkgrey');
             star2.classList.remove('darkgrey');
             star3.classList.remove('darkgrey');   
@@ -82,6 +78,14 @@ xBtn2.addEventListener('mouseup', function (event) {
 
 realMoreLikeThisBtn.addEventListener ('mouseup', function (event) {
     window.open("https://itch.io/games-like/2024870/re-curse"); 
+});
+
+realMoreLikeThisBtn2.addEventListener ('mouseup', function (event) {
+    window.open("https://itch.io/games-like/4190767/recurse"); 
+});
+
+realMoreLikeThisBtn3.addEventListener ('mouseup', function (event) {
+    window.open("https://itch.io/games-like/3773252/recurse"); 
 });
 
 recurse1.addEventListener ('mouseup', function (event) {
@@ -212,7 +216,6 @@ function leftRightHover(hoveredStarId) {
             star4.classList.add('darkgrey');   
             star5.classList.add('darkgrey');  
         } else {
-            console.log('lrh broke');
         }
         star1.addEventListener('mouseout', function (event) {
             star1.classList.remove('darkgrey'); 
@@ -261,7 +264,6 @@ function leftRightHover(hoveredStarId) {
 const numberOfRatings = document.querySelector('.number-of-ratings');
 const ratingBtn = document.querySelector('.rating-submit-button');
 const ratingsNumbers = document.querySelector('.ratings-numbers');
-console.log(ratingBtn);
 ratingBtn.addEventListener('click', function (event) {
     if (starClicked == true) {
         let ratingTotal = 4.82;
