@@ -19,7 +19,10 @@ const recurse1 = document.querySelector('.devpalmer');
 const recurse2 = document.querySelector('.blankimg');
 const recurse3 = document.querySelector('.shootergame');
 
-const gameTitleText = document.querySelector('.game-title-text')
+const gameTitleText = document.querySelector('.game-title-text');
+
+const stars = document.querySelector('#container-for-stars');
+console.log(stars);
 
 
 moreLikeThisBtn.addEventListener('mouseup', function (event) {
@@ -159,6 +162,52 @@ ratingStars.forEach(function (ratingStar) {
     return starId;
     });
 });
+
+
+stars.addEventListener('mouseleave', function (event) {
+    if (starId !== '') {
+        if (starId === 's1') {
+            star1.classList.add('red');
+            star2.classList.remove('red');
+            star3.classList.remove('red');   
+            star4.classList.remove('red');   
+            star5.classList.remove('red');         
+        } else if (starId === 's2') {
+            star1.classList.add('red');
+            star2.classList.add('red');
+            star3.classList.remove('red');   
+            star4.classList.remove('red');   
+            star5.classList.remove('red');       
+        } else if (starId === 's3') {
+            star1.classList.add('red');
+            star2.classList.add('red');
+            star3.classList.add('red');   
+            star4.classList.remove('red');   
+            star5.classList.remove('red');  
+        } else if (starId === 's4') {
+            star1.classList.add('red');
+            star2.classList.add('red');
+            star3.classList.add('red');   
+            star4.classList.add('red');   
+            star5.classList.remove('red');  
+        } else if (starId === 's5') {
+            star1.classList.add('red');
+            star2.classList.add('red');
+            star3.classList.add('red');   
+            star4.classList.add('red');   
+            star5.classList.add('red');  
+        } else {
+        }   
+    } else {
+            star1.classList.remove('darkgrey');
+            star2.classList.remove('darkgrey');
+            star3.classList.remove('darkgrey');   
+            star4.classList.remove('darkgrey');   
+            star5.classList.remove('darkgrey');          
+        }
+    }
+)
+
 
 let rating = 1;
 
