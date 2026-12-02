@@ -642,7 +642,6 @@ div.in-dev {
     position: absolute;
     top: 50%;  /* position the top  edge of the element at the middle of the parent */
     left: 50%; /* position the left edge of the element at the middle of the parent */
-
     transform: translate(-50%, -50%);
     align-items: center;
     justify-content: center;
@@ -651,6 +650,7 @@ div.in-dev {
     border-radius: 5px;
     padding: 10px;
     opacity: 0;
+    transition: 0.4s ease;
     visibility: hidden;
     h2 {
         font-size: 20px;
@@ -749,7 +749,7 @@ div.in-dev {
     align-items: center;
     justify-content: center;
     background: #40434ec1;
-    transition: 0.2s ease;
+    transition: 0.4s ease;
     opacity: 0;
     visibility: hidden;
 }
@@ -774,6 +774,7 @@ div.in-dev {
     gap: 7px;
     width: auto;
     align-self: center;
+    
 }
 
 .star {
